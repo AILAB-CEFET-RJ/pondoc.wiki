@@ -1,4 +1,4 @@
-# Report do Docker
+
 Ao iniciar o projeto, nossa equipe se dedicou à preparação do ambiente de desenvolvimento. Para isso, utilizamos o Docker para criar um ambiente isolado e reproduzível, garantindo consistência entre os diferentes estágios do desenvolvimento. Criamos um Dockerfile que contém todas as dependências necessárias para o projeto, incluindo bibliotecas, ferramentas e configurações específicas.
 
 No entanto, durante o processo de configuração do ambiente com o Docker, enfrentamos alguns desafios relacionados às variáveis de ambiente. As variáveis de ambiente são usadas para configurar diferentes aspectos do projeto, como as credenciais de acesso a serviços externos, URLs de API, chaves de autenticação, entre outros. Porém, tivemos dificuldades em definir corretamente essas variáveis e garantir que elas estivessem configuradas corretamente em todos os ambientes, como desenvolvimento, teste e produção.
