@@ -81,4 +81,4 @@ O Banco de dados utilizado pelo projeto consiste em três tabelas para armazenam
 - Colunas: id, issn,nome e qualis.
 - Essa tabela armazena as informações das contribuições.
 
-![](https://uploaddeimagens.com.br/images/004/508/168/full/5aa341cf-7da6-477f-b95d-ce11c6067d8e.jpeg?1686844876)
+    * ![](https://uploaddeimagens.com.br/images/004/508/168/full/5aa341cf-7da6-477f-b95d-ce11c6067d8e.jpeg?1686844876)
