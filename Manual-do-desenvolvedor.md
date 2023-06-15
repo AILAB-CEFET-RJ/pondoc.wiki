@@ -66,7 +66,7 @@ A seguir, serão apresentados os principais arquivos do sistema.
 
 O Banco de dados utilizado pelo projeto consiste em duas tabelas centrais para armazenamento dos dados.
 
-### 1. Tabela "publications":*
+### 1. Tabela "publications":
 
 - Colunas: id, title, authors, year, journal, volume, number, pages, doi, url, abstract, keywords, citation_count.
 - Essa tabela armazena as informações das publicações, como título, autores, ano, periódico, volume, número de publicação, páginas, DOI, URL, resumo, palavras-chave e contagem de citações.
