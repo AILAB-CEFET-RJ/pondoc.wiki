@@ -59,3 +59,8 @@ A seguir, serão apresentados os principais arquivos do sistema.
 
 
 Quando todos esses arquivos são usados em conjunto, eles formam um sistema completo para processar, armazenar e relatar dados relacionados a periódicos, conferências e autores. O arquivo app.py atua como a interface do usuário, permitindo que os usuários interajam com o sistema por meio de uma interface web. Os dados são transcritos e processados pelos arquivos transcriber.py e main.py, e os resultados são armazenados em um banco de dados SQLite criado pelo arquivo create_tables.py. Os relatórios finais são gerados e disponibilizados para download por meio da interface web fornecida pelo arquivo app.py. Os scripts no arquivo scriptsdb.py são usados para criar as tabelas do banco de dados e inserir dados iniciais quando necessário.
+
+
+# Banco de dados
+
+- Explicar melhor como está estruturado o Banco de dados.
