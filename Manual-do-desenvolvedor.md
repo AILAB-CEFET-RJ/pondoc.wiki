@@ -3,7 +3,7 @@ Este manual tem como intuito facilitar o entendimento do código, através de um
 A seguir, serão apresentados os principais arquivos do sistema.
 
 # Montando ambiente
-- Tendo o Docker devidamente instalado no computador. Para rodar o ambiente do projeto, após acessar o código, basta rodar a linha de comando no terminal::
+- Tendo o Docker devidamente instalado no computador. Para rodar o ambiente do projeto, após acessar o código, basta rodar na raíz do projeto a linha de comando:
  ``docker-compose up --build`` e acessar o endereço [http://127.0.0.1:3000/](http://127.0.0.1:3000/).
 # Arquivos utilizados
 
