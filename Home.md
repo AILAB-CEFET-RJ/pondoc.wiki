@@ -8,4 +8,4 @@ Atualmente, espera-se que a atuação do projeto ocorra da seguinte forma:
 - Quando rodada a ferramenta web-scraper pela primeira vez, leva-se um tempo considerável para obtenção dos dados, uma vez que a ferramenta realizará a busca página a página lattes para que se obtenha todos os dados disponíveis no portal. 
 - O relatório final gerado, será por período de tempo, conforme definida na solicitação da tela HTML do sistema. A expectative é que com os dados obtidos possa se ter a planilha a seguir:
 
-![Resultado lattes](https://uploaddeimagens.com.br/imagens/I2KeaZM)
+![Resultado lattes](https://drive.google.com/file/d/1KbdymZusjhSXaPQTIzfDeodwJBx0eXH4/view?usp=sharing)
