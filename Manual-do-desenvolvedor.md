@@ -32,6 +32,7 @@ A seguir, serão apresentados os principais arquivos do sistema.
 - Função: Contém funções auxiliares para processar dados e realizar cálculos relacionados aos autores e suas correlações.
 - Funcionamento: Este arquivo contém funções que são usadas para manipular e processar os dados dos autores, calcular suas correlações e gerar os resultados necessários para a criação dos relatórios.
 
+
 ### scriptsdb.py:
 
 - Função: Contém scripts para a criação e configuração das tabelas de banco de dados necessárias para o funcionamento do sistema.
@@ -57,6 +58,10 @@ A seguir, serão apresentados os principais arquivos do sistema.
 - Função: Contém scripts para criar as tabelas do banco de dados e inserir dados iniciais.
 - Funcionamento: O arquivo contém funções que executam scripts SQL para criar as tabelas necessárias no banco de dados e inserir dados iniciais, como qualificações e outras informações estáticas.
 
+### reader.py:
+- Função: Extrair informações de publicações acadêmicas do website. Ele faz o download do conteúdo HTML das páginas web e utiliza técnicas de análise para identificar e extrair informações relevantes das publicações.
+- Funcionamento: A função htmlInfos(url) é responsável por analisar o conteúdo HTML de uma página e extrair informações específicas das publicações encontradas nessa página. Essas informações podem incluir títulos de artigos, autores, citações e outros detalhes relevantes. 
+A função read_publications(beginYear, endYear) coordena o processo de download e extração de informações de publicações para um intervalo de anos especificado. Ela utiliza a função htmlInfos para processar diferentes URLs correspondentes a diferentes tipos de informações (por exemplo, informações gerais, informações sobre autores, informações sobre citações) e armazena essas informações em estruturas de dados para uso posterior.
 
 # Aplicação dos arquivos utilizados
 - Quando todos esses arquivos são usados em conjunto, eles formam um sistema completo para processar, armazenar e relatar dados relacionados a periódicos, conferências e autores. O arquivo app.py atua como a interface do usuário, permitindo que os usuários interajam com o sistema por meio de uma interface web. Os dados são transcritos e processados pelos arquivos transcriber.py e main.py, e os resultados são armazenados em um banco de dados SQLite criado pelo arquivo create_tables.py. Os relatórios finais são gerados e disponibilizados para download por meio da interface web fornecida pelo arquivo app.py. Os scripts no arquivo scriptsdb.py são usados para criar as tabelas do banco de dados e inserir dados iniciais quando necessário.
