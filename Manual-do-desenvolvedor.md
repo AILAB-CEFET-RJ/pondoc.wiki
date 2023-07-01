@@ -33,17 +33,17 @@ A seguir, serão apresentados os principais arquivos do sistema.
 - Funcionamento: Este arquivo contém funções que são usadas para manipular e processar os dados dos autores, calcular suas correlações e gerar os resultados necessários para a criação dos relatórios.
 
 
-### scriptsdb.py:
+### core/scriptsdb.py:
 
 - Função: Contém scripts para a criação e configuração das tabelas de banco de dados necessárias para o funcionamento do sistema.
 - Funcionamento: Este arquivo contém scripts SQL que criam as tabelas necessárias para armazenar os dados do sistema, como informações sobre conferências, periódicos, autores, etc. Os scripts são executados para criar as tabelas no banco de dados e configurar o ambiente de trabalho.
 
-### main.py:
+### core/main.py:
 
 - Função: Realiza o processamento principal dos dados para gerar os relatórios.
 - Funcionamento: Este arquivo contém a função main que realiza o processamento principal dos dados. Ele recebe os anos iniciais e finais como parâmetros e executa uma série de operações, incluindo a leitura de dados de fontes externas, o processamento dos dados usando as funções do handler.py, a geração dos resultados e a chamada para a função insertData em transcriber.py para criar os arquivos Excel finais.
 
-### create_tables.py:
+### core/database.py:
 
 - Função: Cria as tabelas do banco de dados.
 - Funcionamento: O arquivo contém a função create_tables que cria as tabelas necessárias no banco de dados. Essas tabelas incluem tabelas para armazenar informações sobre periódicos, conferências, autores, qualificações, entre outras informações relevantes para o sistema.
@@ -58,7 +58,7 @@ A seguir, serão apresentados os principais arquivos do sistema.
 - Função: Contém scripts para criar as tabelas do banco de dados e inserir dados iniciais.
 - Funcionamento: O arquivo contém funções que executam scripts SQL para criar as tabelas necessárias no banco de dados e inserir dados iniciais, como qualificações e outras informações estáticas.
 
-### reader.py:
+### core/reader.py:
 - Função: Extrair informações de publicações acadêmicas do website. Ele faz o download do conteúdo HTML das páginas web e utiliza técnicas de análise para identificar e extrair informações relevantes das publicações.
 - Funcionamento: A função htmlInfos(url) é responsável por analisar o conteúdo HTML de uma página e extrair informações específicas das publicações encontradas nessa página. Essas informações podem incluir títulos de artigos, autores, citações e outros detalhes relevantes. 
 A função read_publications(beginYear, endYear) coordena o processo de download e extração de informações de publicações para um intervalo de anos especificado. Ela utiliza a função htmlInfos para processar diferentes URLs correspondentes a diferentes tipos de informações (por exemplo, informações gerais, informações sobre autores, informações sobre citações) e armazena essas informações em estruturas de dados para uso posterior.
